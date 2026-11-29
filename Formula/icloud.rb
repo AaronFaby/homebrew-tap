@@ -2,8 +2,8 @@ class Icloud < Formula
   desc "JSON-first CLI for iCloud Mail, Calendar, and Contacts automation"
   homepage "https://github.com/AaronFaby/icloud-cli"
   url "https://github.com/AaronFaby/icloud-cli.git",
-      tag:      "v1.1.1",
-      revision: "2ac6db0a25bc11bf4b0fca5ab304af567e9ffb97"
+      tag:      "v1.1.2",
+      revision: "68479e5e8a4739e293e6b335e258e93dc8e0fd9e"
   license "MIT"
 
   depends_on "go" => :build
